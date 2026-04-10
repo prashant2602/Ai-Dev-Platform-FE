@@ -9,7 +9,7 @@ function AiDashboard() {
   const callApi = async (endpoint) => {
     try {
       setLoading(true);
-      const BASE_URL = "https://ai-dev-platform-backend.onrender.com";
+      const BASE_URL = "https://ai-dev-platform-backend-k5ds.onrender.com";
       const response = await axios.post(
         `${BASE_URL}/api/ai/${endpoint}`,
         { input }
